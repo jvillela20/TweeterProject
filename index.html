@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tweeter</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <i class="fa-brands fa-twitter brand-icon" aria-hidden="true"></i>
+      <span class="brand-text">Tweeter</span>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="page">
+    <section class="card">
+
+      <div class="composer">
+        <div class="avatar" aria-hidden="true"></div>
+
+        <div class="composer-content">
+          <textarea
+            id="tweetInput"
+            placeholder="What's happening?"
+          ></textarea>
+
+          <div class="composer-footer">
+            <span id="charCount" class="counter">160 char remaining</span>
+            <button id="tweetBtn" class="tweet-btn" type="button">tweeet</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sample posted tweet  -->
+      <div class="tweet">
+        <div class="avatar" aria-hidden="true"></div>
+
+        <div class="tweet-body">
+          <div class="tweet-head">
+            <span class="name">Jesus Villela</span>
+            <span class="handle">@jesus.utrgv</span>
+            <span class="dot">·</span>
+            <span class="time" id="sampleTime">Feb 25 · 11:59 PM</span>
+          </div>
+
+          <p class="tweet-text">Hey, CSCI 3342 is cool!!!!</p>
+
+          <div class="tweet-actions" aria-label="Tweet actions">
+            <i class="fa-regular fa-comment" title="comment"></i>
+            <i class="fa-solid fa-retweet" title="retweet"></i>
+            <i class="fa-solid fa-link" title="link"></i>
+            <i class="fa-regular fa-upload" title="upload"></i>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- External JS  -->
+  <script src="script/script.js"></script>
+</body>
+</html>
